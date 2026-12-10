@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "53203836224",
+    "project_id": "jobs-trend-f0057",
+    "storage_bucket": "jobs-trend-f0057.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:53203836224:android:66e4115d0704904f012ea5",
+        "android_client_info": {
+          "package_name": "com.nasiruddinabubakar.jobtrends"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBxBhA2BrHS-zHMlXd-wa54B1lZZwd6shk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

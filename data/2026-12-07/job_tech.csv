@@ -1,0 +1,583 @@
+job_id,tech,origin
+upwork:2126431059794861280,Machine Learning,skill_tag
+upwork:2126431059794861280,Python,skill_tag
+upwork:2125630481183029275,Machine Learning,skill_tag
+upwork:2125630481183029275,Python,skill_tag
+upwork:2125630481183029275,CatBoost,skill_tag
+upwork:2125630481183029275,XGBoost,skill_tag
+upwork:2125630481183029275,LightGBM,skill_tag
+upwork:2124221643419214279,Machine Learning,skill_tag
+upwork:2124221643419214279,TensorFlow,skill_tag
+upwork:2124221643419214279,Deep Learning,skill_tag
+upwork:2124221643419214279,Python,skill_tag
+upwork:2124221643419214279,Computer Vision,skill_tag
+upwork:2124221643419214279,CVAT,skill_tag
+upwork:2122892793738498624,Machine Learning,skill_tag
+upwork:2122892793738498624,Generative AI,skill_tag
+upwork:2122892793738498624,LLM,skill_tag
+upwork:2122892793738498624,Data Annotation,skill_tag
+upwork:2122533613891863593,Machine Learning,skill_tag
+upwork:2122533613891863593,scikit-learn,skill_tag
+upwork:2122533613891863593,Python,skill_tag
+upwork:2122533613891863593,Predictive Model,skill_tag
+upwork:2122533613891863593,Git,skill_tag
+upwork:2122533613891863593,Code Review,skill_tag
+upwork:2122533613891863593,API Testing,skill_tag
+upwork:2122533613891863593,Data Engineering,skill_tag
+upwork:2118588118839042562,Academic Writing,skill_tag
+upwork:2118588118839042562,Research Papers,skill_tag
+upwork:2118588118839042562,Machine Learning,skill_tag
+upwork:2117096416932274323,Machine Learning,skill_tag
+upwork:2117096416932274323,Python,skill_tag
+upwork:2117096416932274323,R,skill_tag
+upwork:2117096416932274323,Algorithm Development,skill_tag
+upwork:2117096416932274323,Backtesting,skill_tag
+upwork:2088230756537935276,Data Engineering,skill_tag
+upwork:2088230756537935276,BigQuery,skill_tag
+upwork:2088230756537935276,Python,skill_tag
+upwork:2088230756537935276,Machine Learning,skill_tag
+upwork:2088230756537935276,REST API,skill_tag
+upwork:2088230756537935276,GCP,skill_tag
+upwork:2088230756537935276,MLOps,skill_tag
+upwork:2129576019389345920,Python,skill_tag
+upwork:2129576019389345920,Node.js,skill_tag
+upwork:2129576019389345920,JavaScript,skill_tag
+upwork:2129576019389345920,C#,skill_tag
+upwork:2129576019389345920,Java,skill_tag
+upwork:2129576019389345920,API Integration,skill_tag
+upwork:2129576019389345920,AWS,skill_tag
+upwork:2129576019389345920,Browser Automation,skill_tag
+upwork:2129559533606170752,Python,skill_tag
+upwork:2129559533606170752,Claude Code,skill_tag
+upwork:2129559533606170752,PostgreSQL,skill_tag
+upwork:2129559533606170752,Data Lake,skill_tag
+upwork:2129559533606170752,FastAPI,skill_tag
+upwork:2129559533606170752,Web scraping,skill_tag
+upwork:2129559533606170752,requests,description
+upwork:2129559533606170752,BeautifulSoup,description
+upwork:2129559533606170752,PDF extraction,description
+upwork:2129559533606170752,Linux,description
+upwork:2129559533606170752,git,description
+upwork:2129559533606170752,cron,description
+upwork:2129559533606170752,systemd,description
+upwork:2129318833697288791,Data Engineering,skill_tag
+upwork:2129318833697288791,ETL,skill_tag
+upwork:2129318833697288791,SQL,skill_tag
+upwork:2129318833697288791,Data Migration,skill_tag
+upwork:2129318833697288791,Tableau,skill_tag
+upwork:2129318833697288791,Database Design,skill_tag
+upwork:2129318833697288791,Apache Hadoop,skill_tag
+upwork:2129311440160930546,Python,skill_tag
+upwork:2129311440160930546,SQL,skill_tag
+upwork:2129311440160930546,ETL,skill_tag
+upwork:2129277709335790784,Data Engineering,skill_tag
+upwork:2129277709335790784,Data Integration,skill_tag
+upwork:2129277709335790784,Python,skill_tag
+upwork:2129277709335790784,Tableau,skill_tag
+upwork:2129277709335790784,Business Intelligence,skill_tag
+upwork:2129277709335790784,ETL,skill_tag
+upwork:2129277709335790784,Shopify,skill_tag
+upwork:2129277709335790784,SQL,description
+upwork:2129277709335790784,Shopify API,description
+upwork:2129277709335790784,CRM APIs,description
+upwork:2129277709335790784,Ad platform APIs,description
+upwork:2129277709335790784,PostgreSQL,description
+upwork:2129277709335790784,Power BI,description
+upwork:2129277709335790784,"Data modeling (CLV, KPIs)",description
+upwork:2129134084695722038,Computer Vision,skill_tag
+upwork:2129134084695722038,Robotics,skill_tag
+upwork:2129134084695722038,Python,description
+upwork:2129134084695722038,PyTorch,description
+upwork:2129134084695722038,GPU inference,description
+upwork:2129134084695722038,Camera calibration,description
+upwork:2129134084695722038,Sensor fusion (IMU),description
+upwork:2129134084695722038,SLAM,description
+upwork:2129134084695722038,3D hand/pose tracking,description
+upwork:2129134084695722038,Depth estimation,description
+upwork:2129086652996256960,QA Testing,skill_tag
+upwork:2129086652996256960,SQL,skill_tag
+upwork:2129086652996256960,Databricks,skill_tag
+upwork:2129086652996256960,Microsoft Azure,skill_tag
+upwork:2129086652996256960,API Testing,skill_tag
+upwork:2129086652996256960,Database Testing,skill_tag
+upwork:2128987185857037504,Python,skill_tag
+upwork:2128987185857037504,SQL,skill_tag
+upwork:2128987185857037504,ETL,skill_tag
+upwork:2128998307619631703,SQL,skill_tag
+upwork:2128998307619631703,Snowflake,skill_tag
+upwork:2128998307619631703,dbt,skill_tag
+upwork:2128531018796347668,Snowflake,skill_tag
+upwork:2128531018796347668,dbt,skill_tag
+upwork:2128531018796347668,ETL,skill_tag
+upwork:2128531018796347668,Data Engineering,skill_tag
+upwork:2128531018796347668,Klaviyo,skill_tag
+upwork:2128531018796347668,SQL,skill_tag
+upwork:2128531018796347668,Fivetran,skill_tag
+upwork:2128531018796347668,Data Warehousing,skill_tag
+upwork:2129705247142512694,Data Visualization,skill_tag
+upwork:2129705247142512694,Data Modeling,skill_tag
+upwork:2129705247142512694,Power BI,skill_tag
+upwork:2129705247142512694,SQL,skill_tag
+upwork:2129689322554906430,R,skill_tag
+upwork:2129689322554906430,RStudio,skill_tag
+upwork:2129689322554906430,Statistical Analysis,skill_tag
+upwork:2129613236660470976,Excel,skill_tag
+upwork:2129613236660470976,Marketing Analytics,skill_tag
+upwork:2129613236660470976,Power BI,skill_tag
+upwork:2129069613185555409,Excel,skill_tag
+upwork:2129069613185555409,SQL,skill_tag
+upwork:2129069613185555409,Metadata,skill_tag
+upwork:2129069613185555409,Business Analysis,skill_tag
+upwork:2129069613185555409,Data Quality Assessment,skill_tag
+upwork:2129069613185555409,Technical Writing,skill_tag
+upwork:2129069613185555409,Data catalogs,description
+upwork:2129069613185555409,Metadata management,description
+upwork:2129069613185555409,Data lineage,description
+upwork:2129069613185555409,Data classification,description
+upwork:2129069613185555409,Azure,description
+upwork:2128880553482744407,LLM evaluation,skill_tag
+upwork:2128880553482744407,Data Quality Assessment,skill_tag
+upwork:2128880553482744407,Python,skill_tag
+upwork:2128880553482744407,SQL,skill_tag
+upwork:2128880553482744407,JSON,skill_tag
+upwork:2128880553482744407,Statistics,skill_tag
+upwork:2128880553482744407,CSV,description
+upwork:2128880553482744407,JSON-LD,description
+upwork:2128880553482744407,CTDL,description
+upwork:2128880553482744407,LLM output evaluation,description
+upwork:2128880553482744407,Rubrics,description
+upwork:2128331452759257364,Data Visualization,skill_tag
+upwork:2128331452759257364,Excel,skill_tag
+upwork:2128331452759257364,Data Modeling,skill_tag
+upwork:2128331452759257364,Python,skill_tag
+upwork:2128331452759257364,AI tools,description
+upwork:2128331452759257364,Large data files,description
+upwork:2124545047762493895,Sales Analytics,skill_tag
+upwork:2124545047762493895,Marketing Analytics,skill_tag
+upwork:2124545047762493895,Big Data,skill_tag
+upwork:2124545047762493895,Advanced Analytics,skill_tag
+upwork:2124545047762493895,Excel,description
+upwork:2124545047762493895,SQL,description
+upwork:2124545047762493895,Python,description
+upwork:2124545047762493895,Statistics,description
+upwork:2124545047762493895,Financial modeling,description
+upwork:2124545047762493895,Google Ads,description
+upwork:2124545047762493895,Meta Ads,description
+upwork:2124545047762493895,CRM data,description
+upwork:2124545047762493895,Power BI,description
+upwork:2124545047762493895,Attribution modeling,description
+upwork:2124545047762493895,A/B testing,description
+upwork:2124545047762493895,Forecasting,description
+upwork:2124446787883981355,LLM evaluation,skill_tag
+upwork:2124319703738285066,Scriptwriting,skill_tag
+upwork:2124319703738285066,Copy Editing,skill_tag
+upwork:2124319703738285066,Marketing Analytics,skill_tag
+upwork:2123878274051610254,Python,skill_tag
+upwork:2123878274051610254,Tableau,skill_tag
+upwork:2123878274051610254,R,skill_tag
+upwork:2123878274051610254,GIS,skill_tag
+upwork:2123878274051610254,ArcGIS,skill_tag
+upwork:2123878274051610254,Geospatial Data,skill_tag
+upwork:2129454965987766400,Machine Learning,skill_tag
+upwork:2129454965987766400,Generative AI,skill_tag
+upwork:2129454965987766400,LLM,skill_tag
+upwork:2129454965987766400,AI agents,skill_tag
+upwork:2129454965987766400,Python,skill_tag
+upwork:2129454965987766400,LangChain,skill_tag
+upwork:2129454965987766400,MLOps,skill_tag
+upwork:2129454965987766400,Technical Writing,skill_tag
+upwork:2129454965987766400,OpenAI API,description
+upwork:2129454965987766400,Claude API,description
+upwork:2129454965987766400,Hugging Face,description
+upwork:2129454965987766400,LangGraph,description
+upwork:2129454965987766400,LLM evaluation,description
+upwork:2128229002689753364,AI agents,skill_tag
+upwork:2128229002689753364,RAG,skill_tag
+upwork:2128229002689753364,Open-Source LLMs,skill_tag
+upwork:2128229002689753364,Python,skill_tag
+upwork:2128229002689753364,Rust,skill_tag
+upwork:2128229002689753364,PyTorch,skill_tag
+upwork:2128229002689753364,FastAPI,skill_tag
+upwork:2128229002689753364,Docker,skill_tag
+upwork:2127878181142889106,AI agents,skill_tag
+upwork:2127878181142889106,BigQuery,skill_tag
+upwork:2127878181142889106,Claude API,skill_tag
+upwork:2127878181142889106,OpenAI API,skill_tag
+upwork:2127878181142889106,RAG,skill_tag
+upwork:2127878181142889106,Vector databases,description
+upwork:2127878181142889106,Semantic search,description
+upwork:2127878181142889106,Speech/call analytics,description
+upwork:2127878181142889106,LLM evaluation,description
+upwork:2127181237630686077,MLOps,skill_tag
+upwork:2127181237630686077,RAG,skill_tag
+upwork:2127181237630686077,Machine Learning,skill_tag
+upwork:2127181237630686077,LLM,skill_tag
+upwork:2126995996525995910,DevOps,skill_tag
+upwork:2126995996525995910,Python,skill_tag
+upwork:2126995996525995910,Docker,skill_tag
+upwork:2126995996525995910,Kubernetes,skill_tag
+upwork:2126995996525995910,Claude API,skill_tag
+upwork:2126995996525995910,CI/CD,skill_tag
+upwork:2125468629610058494,AI Testing,skill_tag
+upwork:2125468629610058494,QA Engineering,skill_tag
+upwork:2125468629610058494,LLM evaluation,skill_tag
+upwork:2125468629610058494,RAG,skill_tag
+upwork:2124641482697569263,AI agents,skill_tag
+upwork:2124641482697569263,Browser Automation,skill_tag
+upwork:2124641482697569263,LLM,skill_tag
+upwork:2124629534066104990,Node.js,skill_tag
+upwork:2124629534066104990,TypeScript,skill_tag
+upwork:2124629534066104990,OpenAI API,skill_tag
+upwork:2124629534066104990,PostgreSQL,skill_tag
+upwork:2124629534066104990,LLM,skill_tag
+upwork:2124629534066104990,RAG,skill_tag
+upwork:2124629534066104990,Prompt Engineering,skill_tag
+upwork:2124629534066104990,Replit,skill_tag
+upwork:2124629534066104990,SSE streaming,description
+upwork:2124629534066104990,Rate-limit handling,description
+upwork:2124629534066104990,Clerk,description
+upwork:2124629534066104990,Stripe,description
+upwork:2124629534066104990,LLM evaluation,description
+upwork:2123702751441386506,AI agents,skill_tag
+upwork:2123702751441386506,API Integration,skill_tag
+upwork:2123702751441386506,LLM API Integration,skill_tag
+upwork:2123702751441386506,Claude Code,skill_tag
+upwork:2123461377585845902,AI Research,skill_tag
+upwork:2123461377585845902,Computer Vision,skill_tag
+upwork:2123461377585845902,Python,skill_tag
+upwork:2123461377585845902,Machine Learning,skill_tag
+upwork:2123461377585845902,Document AI,skill_tag
+upwork:2123461377585845902,LLM evaluation,skill_tag
+upwork:2129691772208771671,Full-Stack Development,skill_tag
+upwork:2129691772208771671,AI agents,skill_tag
+upwork:2129691772208771671,AI Voice Agent Development,skill_tag
+upwork:2129691772208771671,Vapi,skill_tag
+upwork:2129691772208771671,API Integration,skill_tag
+upwork:2129319844536734624,Claude API,skill_tag
+upwork:2129319844536734624,OpenAI API,skill_tag
+upwork:2129319844536734624,AI agents,skill_tag
+upwork:2129319844536734624,Reporting Automation,skill_tag
+upwork:2129319844536734624,POS & delivery-platform APIs,description
+upwork:2129319844536734624,Meta Ads API,description
+upwork:2129319844536734624,Google Ads API,description
+upwork:2129319844536734624,Email/SMS tools,description
+upwork:2129319844536734624,Google Business Profile,description
+upwork:2129319844536734624,Human-in-the-loop approvals,description
+upwork:2129115931546683446,AI agents,skill_tag
+upwork:2129115931546683446,OpenAI API,skill_tag
+upwork:2129115931546683446,Shopify,skill_tag
+upwork:2129115931546683446,AI Integration APIs & Tools,skill_tag
+upwork:2129085479089592126,Claude API,skill_tag
+upwork:2129085479089592126,Generative AI Prompt Engineering,skill_tag
+upwork:2129085479089592126,AI agents,skill_tag
+upwork:2129085479089592126,CRM Automation,skill_tag
+upwork:2129085479089592126,Knowledge Management,skill_tag
+upwork:2128877068582355602,RAG,skill_tag
+upwork:2128877068582355602,AI agents,skill_tag
+upwork:2128877068582355602,LangGraph,skill_tag
+upwork:2128877068582355602,LLM,skill_tag
+upwork:2128877068582355602,Python,skill_tag
+upwork:2128877068582355602,OpenAI API,skill_tag
+upwork:2128745629587323634,Python,skill_tag
+upwork:2128745629587323634,Agentic Workflows,skill_tag
+upwork:2128745629587323634,LLM,skill_tag
+upwork:2128745629587323634,LLM evaluation,skill_tag
+upwork:2128706784986366610,Python,skill_tag
+upwork:2128706784986366610,AI agents,skill_tag
+upwork:2128404071759461106,AI agents,skill_tag
+upwork:2128404071759461106,Email Automation,skill_tag
+upwork:2128404071759461106,Lead Generation,skill_tag
+upwork:2128280471430290385,Retell AI,skill_tag
+upwork:2128280471430290385,OpenAI API,skill_tag
+upwork:2128280471430290385,Twilio,skill_tag
+upwork:2128280471430290385,Voice AI,skill_tag
+upwork:2128899719702999639,Image Annotation,skill_tag
+upwork:2128899719702999639,Data Annotation,skill_tag
+upwork:2125522351149077246,Computer Vision,skill_tag
+upwork:2125522351149077246,3D Vision,skill_tag
+upwork:2125522351149077246,Statistics,skill_tag
+upwork:2125522351149077246,Quantitative Analysis,skill_tag
+upwork:2125359441758131459,Image Processing,skill_tag
+upwork:2125359441758131459,Deep Learning,skill_tag
+upwork:2125359441758131459,Machine Learning,skill_tag
+upwork:2125359441758131459,AI Image Editing,skill_tag
+upwork:2125359441758131459,Adobe Lightroom,skill_tag
+upwork:2121404673900052733,Python,skill_tag
+upwork:2121404673900052733,Computer Vision,skill_tag
+upwork:2121404673900052733,OpenCV,skill_tag
+upwork:2113321746274389627,Computer Vision,skill_tag
+upwork:2113321746274389627,Photogrammetry,skill_tag
+upwork:2113321746274389627,3D Modeling,skill_tag
+upwork:2112893246473333321,Computer Vision,skill_tag
+upwork:2112893246473333321,Deep Learning,skill_tag
+upwork:2112893246473333321,Image Recognition,skill_tag
+upwork:2112893246473333321,Python,skill_tag
+upwork:2112893246473333321,Machine Learning,skill_tag
+upwork:2110169650436696034,Computer Vision,skill_tag
+upwork:2110169650436696034,Python,skill_tag
+upwork:2110169650436696034,C++,skill_tag
+upwork:2110169650436696034,LiDAR,skill_tag
+upwork:2110169650436696034,Point Cloud,skill_tag
+upwork:2110169650436696034,3D Modeling,skill_tag
+upwork:2110169650436696034,Unitree L2 SDK,description
+upwork:2110169650436696034,LiDAR point clouds,description
+upwork:2110169650436696034,Surface reconstruction / meshing,description
+upwork:2110169650436696034,Calibration,description
+upwork:2110169650436696034,Ubuntu 22.04,description
+upwork:2110169650436696034,PLY/STL export,description
+upwork:2108923179271735248,Computer Vision,skill_tag
+upwork:2108923179271735248,Image Analysis,skill_tag
+upwork:2108923179271735248,Machine Learning,skill_tag
+upwork:2108923179271735248,Bioinformatics,skill_tag
+upwork:2120104933162285719,Python,skill_tag
+upwork:2120104933162285719,Vertex AI,skill_tag
+upwork:2120104933162285719,Computer Vision,skill_tag
+upwork:2120104933162285719,Machine Learning,skill_tag
+upwork:2120104933162285719,MLOps,skill_tag
+upwork:2120104933162285719,LLM Fine-Tuning,skill_tag
+upwork:2129607018344051287,Figma,skill_tag
+upwork:2129607018344051287,UX & UI,skill_tag
+upwork:2129607018344051287,Analytics Dashboard,skill_tag
+upwork:2129607018344051287,SaaS,skill_tag
+upwork:2129592756222038892,Excel,skill_tag
+upwork:2129592756222038892,Financial Modeling,skill_tag
+upwork:2129552584975255606,PHP,skill_tag
+upwork:2129552584975255606,CodeIgniter,skill_tag
+upwork:2129552584975255606,MySQL,skill_tag
+upwork:2129552584975255606,JavaScript,skill_tag
+upwork:2129552584975255606,jQuery,skill_tag
+upwork:2129552584975255606,CSS,skill_tag
+upwork:2129015932874261696,HighLevel,skill_tag
+upwork:2129015932874261696,Zapier,skill_tag
+upwork:2129015932874261696,CRM Automation,skill_tag
+upwork:2129015932874261696,API Integration,skill_tag
+upwork:2128663023791768768,Looker Studio,skill_tag
+upwork:2128663023791768768,Data Visualization,skill_tag
+upwork:2128663023791768768,Google Analytics 4,skill_tag
+upwork:2128663023791768768,Google Sheets,skill_tag
+upwork:2128010480436960209,Google Sheets,skill_tag
+upwork:2128010480436960209,Predictive Model,skill_tag
+upwork:2128010480436960209,Dashboard,skill_tag
+upwork:2127866279006833926,QuickBooks,skill_tag
+upwork:2127866279006833926,Looker Studio,skill_tag
+upwork:2127866279006833926,Bookkeeping,skill_tag
+upwork:2127800844778963602,Web Development,skill_tag
+upwork:2127560244209856456,n8n,skill_tag
+upwork:2127560244209856456,HubSpot,skill_tag
+upwork:2127560244209856456,API Integration,skill_tag
+upwork:2127560244209856456,Supabase,skill_tag
+upwork:2127560244209856456,JavaScript,skill_tag
+upwork:2127560244209856456,Apollo.io,skill_tag
+upwork:2127246619571133594,Zoho CRM,skill_tag
+upwork:2127246619571133594,Zoho Analytics,skill_tag
+upwork:2127246619571133594,CRM Automation,skill_tag
+upwork:2127246619571133594,n8n,skill_tag
+upwork:2127246619571133594,Make.com,skill_tag
+upwork:2128478995278707442,Web scraping,skill_tag
+upwork:2128478995278707442,Data Entry,skill_tag
+upwork:2127990025244171217,Lead Generation,skill_tag
+upwork:2127990025244171217,Appointment Setting,skill_tag
+upwork:2127990025244171217,Cold Calling,skill_tag
+upwork:2127800652561177553,Web scraping,skill_tag
+upwork:2127800652561177553,Product Listings,skill_tag
+upwork:2127800652561177553,Python,skill_tag
+upwork:2127767606267933264,Python,skill_tag
+upwork:2127767606267933264,FastAPI,skill_tag
+upwork:2127767606267933264,REST API,skill_tag
+upwork:2127767606267933264,Web scraping,skill_tag
+upwork:2127767606267933264,Selenium,skill_tag
+upwork:2127767606267933264,Scrapy,skill_tag
+upwork:2127767606267933264,pandas,skill_tag
+upwork:2127767606267933264,PostgreSQL,skill_tag
+upwork:2127767606267933264,Docker,skill_tag
+upwork:2125300127721181595,Web scraping,skill_tag
+upwork:2125300127721181595,Python,skill_tag
+upwork:2125300127721181595,Data Extraction,skill_tag
+upwork:2124513342683750613,Python,skill_tag
+upwork:2124513342683750613,Scrapy,skill_tag
+upwork:2124513342683750613,Data Extraction,skill_tag
+upwork:2124513342683750613,API Integration,skill_tag
+upwork:2124513342683750613,Data Engineering,skill_tag
+upwork:2123790085121833994,Python,skill_tag
+upwork:2123790085121833994,Web scraping,skill_tag
+upwork:2123604874783323119,Web scraping,skill_tag
+upwork:2123604874783323119,Data Mining,skill_tag
+upwork:2123604874783323119,Web Crawling,skill_tag
+upwork:2123516040825413845,Web scraping,skill_tag
+upwork:2123516040825413845,Web Crawling,skill_tag
+upwork:2123516040825413845,Python,skill_tag
+upwork:2123516040825413845,Scrapy,skill_tag
+upwork:2122191064167276999,Web scraping,skill_tag
+upwork:2122191064167276999,Scrapy,skill_tag
+upwork:2122191064167276999,Mobile API Reverse Engineering,skill_tag
+upwork:2125501859329673292,Data Engineering,skill_tag
+upwork:2125501859329673292,Python,skill_tag
+upwork:2125501859329673292,ETL,skill_tag
+upwork:2125501859329673292,Machine Learning,skill_tag
+upwork:2124990184805069807,Data Engineering,skill_tag
+upwork:2124990184805069807,Python,skill_tag
+upwork:2124990184805069807,ETL,skill_tag
+upwork:2124990184805069807,Machine Learning,skill_tag
+upwork:2124231375899816943,Data Engineering,skill_tag
+upwork:2124231375899816943,Python,skill_tag
+upwork:2124231375899816943,ETL,skill_tag
+upwork:2124231375899816943,Machine Learning,skill_tag
+upwork:2123200720344979086,Technical Writing,skill_tag
+upwork:2123200720344979086,Machine Learning,skill_tag
+upwork:2123126769609276426,DeFi,skill_tag
+upwork:2123126769609276426,Blockchain,skill_tag
+upwork:2123126769609276426,Smart Contract,skill_tag
+upwork:2121248941049251580,Microsoft Azure,skill_tag
+upwork:2121248941049251580,AI Research,skill_tag
+upwork:2120895057738503674,Statistics,skill_tag
+upwork:2120895057738503674,Real-estate market data,description
+upwork:2120895057738503674,Report review,description
+upwork:2113271420165228066,Data Engineering,skill_tag
+upwork:2113271420165228066,ETL,skill_tag
+upwork:2113271420165228066,SQL,skill_tag
+upwork:2113271420165228066,Machine Learning,skill_tag
+upwork:2113271420165228066,Database Design,skill_tag
+upwork:2097360500455936517,BigQuery,skill_tag
+upwork:2097360500455936517,SQL,skill_tag
+upwork:2097360500455936517,Data Visualization,skill_tag
+upwork:2128473369056697297,Python,skill_tag
+upwork:2128473369056697297,Machine Learning,skill_tag
+upwork:2128473369056697297,Big Data,skill_tag
+upwork:2128473369056697297,AWS,skill_tag
+upwork:2128473369056697297,Apache Spark,skill_tag
+upwork:2128473369056697297,ETL,skill_tag
+upwork:2128473369056697297,Apache Hadoop,skill_tag
+upwork:2128330786510844180,Python,skill_tag
+upwork:2128330786510844180,Apache Hadoop,skill_tag
+upwork:2128330786510844180,SAS,skill_tag
+upwork:2128330786510844180,Algorithm Development,skill_tag
+upwork:2128232597044004918,Salesforce,skill_tag
+upwork:2128232597044004918,Agentforce,skill_tag
+upwork:2128232597044004918,Apex,skill_tag
+upwork:2128232597044004918,Data Cloud,skill_tag
+upwork:2127781855153233120,Apache Kafka,skill_tag
+upwork:2127781855153233120,Apache Flink,skill_tag
+upwork:2127781855153233120,Kafka Streams,skill_tag
+upwork:2127782356421262712,Debezium,skill_tag
+upwork:2127782356421262712,Apache Kafka,skill_tag
+upwork:2127782356421262712,Kafka Connect,skill_tag
+upwork:2127782356421262712,Java,skill_tag
+upwork:2127782356421262712,Spring Boot,skill_tag
+upwork:2127782356421262712,SQL Server,skill_tag
+upwork:2127782356421262712,PostgreSQL,skill_tag
+upwork:2127782356421262712,Oracle,skill_tag
+upwork:2126372056649747861,Microsoft Fabric,skill_tag
+upwork:2126372056649747861,PySpark,skill_tag
+upwork:2126372056649747861,NetSuite,skill_tag
+upwork:2126372056649747861,ETL,skill_tag
+upwork:2126372056649747861,Data Quality Assessment,skill_tag
+upwork:2126372056649747861,Power BI,skill_tag
+upwork:2126372056649747861,Python,description
+upwork:2126372056649747861,SQL,description
+upwork:2126372056649747861,CDC,description
+upwork:2126372056649747861,Data profiling,description
+upwork:2123293553315813006,Python,skill_tag
+upwork:2123293553315813006,LangChain,skill_tag
+upwork:2123293553315813006,LangGraph,skill_tag
+upwork:2123293553315813006,RAG,skill_tag
+upwork:2123063132707624590,Next.js,skill_tag
+upwork:2123063132707624590,React,skill_tag
+upwork:2123063132707624590,Node.js,skill_tag
+upwork:2123063132707624590,Python,skill_tag
+upwork:2123063132707624590,OpenAI API,skill_tag
+upwork:2123063132707624590,PostgreSQL,skill_tag
+upwork:2123063132707624590,OCR,skill_tag
+upwork:2122789967541945385,Python,skill_tag
+upwork:2122789967541945385,LLM,skill_tag
+upwork:2122789967541945385,AI agents,skill_tag
+upwork:2122789967541945385,Docker,skill_tag
+upwork:2122789967541945385,Cloud Computing,skill_tag
+upwork:2122789967541945385,Software Architecture,skill_tag
+upwork:2121341306571286257,Python,skill_tag
+upwork:2121341306571286257,Machine Learning,skill_tag
+upwork:2121341306571286257,LLM,skill_tag
+upwork:2121341306571286257,RAG,skill_tag
+upwork:2121341306571286257,PostgreSQL,skill_tag
+upwork:2121341306571286257,HIPAA,skill_tag
+upwork:2121341306571286257,AWS,skill_tag
+upwork:2120881892029947726,React,skill_tag
+upwork:2120881892029947726,Python,skill_tag
+upwork:2120881892029947726,Netlify,skill_tag
+upwork:2120881892029947726,AI Implementation,skill_tag
+upwork:2120513209317932371,Local LLM,skill_tag
+upwork:2120513209317932371,AI Chatbot,skill_tag
+upwork:2120513209317932371,AI agents,skill_tag
+upwork:2120513209317932371,Google Workspace API,skill_tag
+upwork:2120241175969546710,LiteLLM,skill_tag
+upwork:2120241175969546710,Fine-Tuning,skill_tag
+upwork:2120241175969546710,LLM evaluation,skill_tag
+upwork:2120241175969546710,Python,skill_tag
+upwork:2120241175969546710,Devin,skill_tag
+upwork:2119917217938870095,TypeScript,skill_tag
+upwork:2119917217938870095,Next.js,skill_tag
+upwork:2119917217938870095,Node.js,skill_tag
+upwork:2119917217938870095,PostgreSQL,skill_tag
+upwork:2119917217938870095,OpenAI API,skill_tag
+upwork:2119917217938870095,Claude API,skill_tag
+upwork:2119917217938870095,GCP,skill_tag
+upwork:2119917217938870095,AI agents,skill_tag
+upwork:2128273604886102674,AI agents,skill_tag
+upwork:2128273604886102674,n8n,skill_tag
+upwork:2128273604886102674,Make.com,skill_tag
+upwork:2128273604886102674,Twilio,skill_tag
+upwork:2128273604886102674,WhatsApp,skill_tag
+upwork:2128273604886102674,ElevenLabs,skill_tag
+upwork:2128273604886102674,Coaching,skill_tag
+upwork:2128273604886102674,WhatsApp Business API,description
+upwork:2128273604886102674,Voice agents,description
+upwork:2128273604886102674,Databases,description
+upwork:2128273604886102674,Multilingual (Arabic),description
+upwork:2127877512134623890,Voice AI,skill_tag
+upwork:2127877512134623890,Toast POS,skill_tag
+upwork:2127877512134623890,Speech Recognition,skill_tag
+upwork:2127805765269575287,TypeScript,skill_tag
+upwork:2127805765269575287,React,skill_tag
+upwork:2127805765269575287,Node.js,skill_tag
+upwork:2127805765269575287,PostgreSQL,skill_tag
+upwork:2127805765269575287,Claude Code,skill_tag
+upwork:2127805765269575287,Test Automation,skill_tag
+upwork:2127805765269575287,SaaS Development,skill_tag
+upwork:2127653309633212360,AI agents,skill_tag
+upwork:2127653309633212360,OpenAI Agents SDK,skill_tag
+upwork:2127653309633212360,AI Voice Agent Development,skill_tag
+upwork:2127649183050444744,React,skill_tag
+upwork:2127649183050444744,TypeScript,skill_tag
+upwork:2127649183050444744,Remotion,skill_tag
+upwork:2127649183050444744,FFmpeg,skill_tag
+upwork:2127649183050444744,AI agents,skill_tag
+upwork:2127649183050444744,Motion Graphics,skill_tag
+upwork:2127610493330532230,AI agents,skill_tag
+upwork:2127610493330532230,Agent Memory,skill_tag
+upwork:2127610493330532230,Sales Automation,skill_tag
+upwork:2124647365772159112,Statistics,skill_tag
+upwork:2124647365772159112,Stata,skill_tag
+upwork:2124647365772159112,SPSS,skill_tag
+upwork:2124647365772159112,Excel,skill_tag
+upwork:2124647365772159112,Regression,skill_tag
+upwork:2123903218073229982,Python,skill_tag
+upwork:2123903218073229982,SQL,skill_tag
+upwork:2123903218073229982,PostgreSQL,skill_tag
+upwork:2123903218073229982,Jupyter,skill_tag
+upwork:2123903218073229982,Predictive Analytics,skill_tag
+upwork:2123903218073229982,Forecasting,skill_tag
+upwork:2122144305281950151,Statistics,skill_tag
+upwork:2122144305281950151,Machine Learning,skill_tag
+upwork:2122144305281950151,Algorithm Development,skill_tag
+upwork:2122144305281950151,Deep Learning,skill_tag
+upwork:2122144305281950151,NLP,skill_tag
+upwork:2122144305281950151,Optimization,skill_tag
+upwork:2119858295964187414,Statistics,skill_tag
+upwork:2119858295964187414,Mathematics,skill_tag
+upwork:2118675452321450197,Bayesian Analysis,skill_tag
+upwork:2118675452321450197,Gradient Boosting,skill_tag
+upwork:2118675452321450197,Predictive Model,skill_tag
+upwork:2118675452321450197,Quantitative Finance,skill_tag
+upwork:2118675452321450197,Python,skill_tag
+upwork:2101460810792806104,Data Visualization,skill_tag
+upwork:2101460810792806104,Quantitative Analysis,skill_tag
+upwork:2101460810792806104,Backtesting,skill_tag

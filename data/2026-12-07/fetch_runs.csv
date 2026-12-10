@@ -1,0 +1,2 @@
+id,source,started_at,finished_at,status,areas_searched,results_scanned,notes
+upwork:2026-12-07T14:30,upwork,2026-12-07T14:30:00+05:00,,ok,"Data engineering / ETL; ML engineering; Data analysis / BI; Data science / statistics; NLP / LLM; RAG / AI agents; Computer vision; MLOps; Dashboards / data viz; Web scraping",111,"First pull. 16 opened in full, 10 ranked."

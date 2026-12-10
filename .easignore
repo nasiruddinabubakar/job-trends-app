@@ -1,0 +1,11 @@
+# Upload list for EAS builds (replaces .gitignore for EAS).
+node_modules/
+.expo/
+dist/
+web-build/
+.env
+.env*.local
+# Raw pulls and SQL aren't needed in the app (demo data is bundled as src/data/seed.json).
+/data/
+/supabase/
+/docs/
